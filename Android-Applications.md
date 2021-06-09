@@ -15,9 +15,13 @@ We provide this feature to give you interesting news that you would like to read
 
 Got in an emergency situation and don't know what to do? We covered it up in this feature! We got several tips that you can look at, contains text and videos that will redirected to YouTube.
 
+***
+
 ## Responder App
-1. Reports Feed
-2. Update Report Status
+
+#### Reports Feed
+
+#### Update Report Status
 
 Status types:
 * `Waiting for responder`: Accepting user report, responder reading the automated reports
