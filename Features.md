@@ -1,10 +1,12 @@
 ## User App
-1. SOS Panic Button
-2. News Feed
+
+#### SOS Panic Button
+
+#### News Feed
 
 N
 
-3. Tips Section
+#### Tips Section
 
 Create the details page of the tips with text and video content. For the video content it is redirected to youtube.
 
