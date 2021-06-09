@@ -1,7 +1,11 @@
 ## User App
 1. SOS Panic Button
 2. News Feed
+
+N
+
 3. Tips Section
+
 Create the details page of the tips with text and video content. For the video content it is redirected to youtube.
 
 ## Responder App
