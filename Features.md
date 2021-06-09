@@ -4,8 +4,10 @@
 3. Tips Section
 
 ## Responder App
-1. ...
+1. Reports Feed
+2. Update Report Status
 
 Status types:
-* `[ADD_STATUS]`: accepting user report
-* ..
+* `Waiting for responder`: Accepting user report, responder reading the automated reports
+* `Responder on progress`: Responder on his/her way to the reporter's location
+* `Case resolved`: When the emergency case is resolved
