@@ -4,4 +4,7 @@
 3. Tips Section
 
 ## Responder App
-1. 
+1. ...
+> Status:
+> `[ADD_STATUS]`: accepting user report
+> ..
