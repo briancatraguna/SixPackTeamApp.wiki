@@ -5,6 +5,6 @@
 
 ## Responder App
 1. ...
-> Status:
-> `[ADD_STATUS]`: accepting user report
-> ..
+Status types:
+* `[ADD_STATUS]`: accepting user report
+* ..
